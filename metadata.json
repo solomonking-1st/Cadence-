@@ -1,0 +1,6 @@
+{
+  "name": "Cadence",
+  "description": "Dynamic personal operations and execution workspace with configurable daily schedules, time blocks, custom categories, priorities, Kanban views, real-time analytics, and portable JSON/CSV backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
